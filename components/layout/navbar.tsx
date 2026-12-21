@@ -27,7 +27,7 @@ export function Navbar() {
             <ShieldHalf className="h-5 w-5 text-background" />
           </div>
           <span className="font-display text-lg font-semibold tracking-wide text-white">
-            OSINT<span className="text-primary">Hub</span>
+            CyberIntel<span className="text-primary">X</span>
           </span>
         </Link>
 
