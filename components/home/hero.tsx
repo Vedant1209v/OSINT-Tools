@@ -214,7 +214,7 @@ export function Hero() {
             <Download className="h-5 w-5 transition-transform group-hover:translate-y-0.5" />
           </a>
 
-          <p className="text-sm text-slate-400">npm run dev
+          <p className="text-sm text-slate-400">
             Android · Version 1.1.0 · Free Download
           </p>
 
